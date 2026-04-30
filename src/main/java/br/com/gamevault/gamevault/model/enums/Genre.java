@@ -6,7 +6,7 @@ public enum Genre {
     RPG("RPG"),
     STRATEGY("Strategy"),
     HORROR("Horror"),
-    Sports("Sports"),
+    SPORTS("Sports"),
     ADVENTURE("Adventure"),
     SIMULATION("Simulation"),
 
