@@ -36,4 +36,6 @@ public class DeveloperService {
     public boolean existsByName(String name){
         return repository.findByNameIgnoreCase(name).isPresent();
     }
+
+    public void deleteById(Long id) {repository.deleteById(id);}
 }
